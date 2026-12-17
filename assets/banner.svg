@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a78bfa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#64748b;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for accent line -->
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a78bfa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Glow filter for text -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Soft glow for particles -->
+    <filter id="particleGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Floating particle animation -->
+    <style type="text/css"><![CDATA[
+      @keyframes floatUp {
+        0% { transform: translateY(0) translateX(0); opacity: 0; }
+        10% { opacity: 1; }
+        90% { opacity: 1; }
+        100% { transform: translateY(-320px) translateX(var(--dx)); opacity: 0; }
+      }
+      
+      @keyframes pulse {
+        0%, 100% { opacity: 0.6; r: 2; }
+        50% { opacity: 1; r: 3.5; }
+      }
+      
+      @keyframes shimmer {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(100%); }
+      }
+      
+      @keyframes rotateSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      
+      .particle {
+        animation: floatUp var(--duration, 15s) linear infinite;
+        filter: url(#particleGlow);
+      }
+      
+      .pulse-ring {
+        animation: pulse 3s ease-in-out infinite;
+        transform-origin: center;
+      }
+      
+      .shimmer-line {
+        animation: shimmer 4s ease-in-out infinite;
+      }
+      
+      .rotating-shape {
+        animation: rotateSlow 20s linear infinite;
+        transform-origin: center;
+      }
+      
+      .title-text {
+        filter: url(#glow);
+      }
+      
+      .subtitle-text {
+        opacity: 0.9;
+      }
+    ]]></style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148,163,184,0.03)" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  
+  <!-- Animated floating particles -->
+  <g class="particles">
+    <!-- Row 1 -->
+    <circle class="particle" cx="80" cy="280" r="2" fill="#22d3ee" style="--duration: 12s; --dx: 30px;" opacity="0.7"/>
+    <circle class="particle" cx="200" cy="290" r="1.5" fill="#a78bfa" style="--duration: 15s; --dx: -20px;" opacity="0.6"/>
+    <circle class="particle" cx="350" cy="270" r="2.5" fill="#f472b6" style="--duration: 10s; --dx: 40px;" opacity="0.5"/>
+    <circle class="particle" cx="500" cy="285" r="1.5" fill="#60a5fa" style="--duration: 18s; --dx: -30px;" opacity="0.7"/>
+    <circle class="particle" cx="650" cy="275" r="2" fill="#22d3ee" style="--duration: 14s; --dx: 25px;" opacity="0.6"/>
+    <circle class="particle" cx="800" cy="290" r="1.5" fill="#a78bfa" style="--duration: 16s; --dx: -35px;" opacity="0.5"/>
+    <circle class="particle" cx="950" cy="280" r="2.5" fill="#f472b6" style="--duration: 11s; --dx: 50px;" opacity="0.7"/>
+    <circle class="particle" cx="1100" cy="270" r="1.5" fill="#60a5fa" style="--duration: 13s; --dx: -15px;" opacity="0.6"/>
+    
+    <!-- Row 2 -->
+    <circle class="particle" cx="150" cy="200" r="1.5" fill="#22d3ee" style="--duration: 17s; --dx: -25px;" opacity="0.5"/>
+    <circle class="particle" cx="300" cy="180" r="2" fill="#a78bfa" style="--duration: 13s; --dx: 35px;" opacity="0.6"/>
+    <circle class="particle" cx="450" cy="210" r="1.5" fill="#f472b6" style="--duration: 19s; --dx: -40px;" opacity="0.5"/>
+    <circle class="particle" cx="600" cy="190" r="2.5" fill="#60a5fa" style="--duration: 11s; --dx: 30px;" opacity="0.7"/>
+    <circle class="particle" cx="750" cy="205" r="1.5" fill="#22d3ee" style="--duration: 15s; --dx: -20px;" opacity="0.6"/>
+    <circle class="particle" cx="900" cy="185" r="2" fill="#a78bfa" style="--duration: 14s; --dx: 45px;" opacity="0.5"/>
+    <circle class="particle" cx="1050" cy="200" r="1.5" fill="#f472b6" style="--duration: 12s; --dx: -30px;" opacity="0.6"/>
+    <circle class="particle" cx="50" cy="195" r="2.5" fill="#60a5fa" style="--duration: 16s; --dx: 20px;" opacity="0.5"/>
+    
+    <!-- Row 3 -->
+    <circle class="particle" cx="120" cy="80" r="1.5" fill="#22d3ee" style="--duration: 20s; --dx: 15px;" opacity="0.4"/>
+    <circle class="particle" cx="280" cy="60" r="2" fill="#a78bfa" style="--duration: 18s; --dx: -35px;" opacity="0.5"/>
+    <circle class="particle" cx="420" cy="90" r="1.5" fill="#f472b6" style="--duration: 14s; --dx: 25px;" opacity="0.4"/>
+    <circle class="particle" cx="580" cy="70" r="2.5" fill="#60a5fa" style="--duration: 16s; --dx: -45px;" opacity="0.5"/>
+    <circle class="particle" cx="720" cy="85" r="1.5" fill="#22d3ee" style="--duration: 19s; --dx: 30px;" opacity="0.4"/>
+    <circle class="particle" cx="880" cy="65" r="2" fill="#a78bfa" style="--duration: 13s; --dx: -20px;" opacity="0.5"/>
+    <circle class="particle" cx="1020" cy="90" r="1.5" fill="#f472b6" style="--duration: 17s; --dx: 40px;" opacity="0.4"/>
+    <circle class="particle" cx="30" cy="75" r="2.5" fill="#60a5fa" style="--duration: 15s; --dx: -25px;" opacity="0.5"/>
+  </g>
+  
+  <!-- Animated geometric shapes (subtle, background) -->
+  <g class="shapes" opacity="0.08">
+    <!-- Rotating hexagon -->
+    <polygon class="rotating-shape" points="600,150 650,121 700,121 750,150 700,179 650,179" fill="none" stroke="#22d3ee" stroke-width="1.5"/>
+    
+    <!-- Rotating square -->
+    <rect class="rotating-shape" x="200" y="80" width="60" height="60" fill="none" stroke="#a78bfa" stroke-width="1" rx="4"/>
+    
+    <!-- Rotating triangle -->
+    <polygon class="rotating-shape" points="1000,100 970,150 1030,150" fill="none" stroke="#f472b6" stroke-width="1"/>
+    
+    <!-- Rotating circle ring -->
+    <circle class="pulse-ring" cx="400" cy="130" r="40" fill="none" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="10,5"/>
+    <circle class="pulse-ring" cx="900" cy="120" r="30" fill="none" stroke="#22d3ee" stroke-width="1" stroke-dasharray="8,4" style="animation-delay: 1.5s;"/>
+  </g>
+  
+  <!-- Flowing lines (data flow visualization) -->
+  <g class="flows" opacity="0.12">
+    <path class="shimmer-line" d="M 100,240 Q 300,200 500,240 Q 700,280 900,240 Q 1100,200 1150,240" 
+          fill="none" stroke="url(#accentGradient)" stroke-width="2" stroke-linecap="round"/>
+    <path class="shimmer-line" d="M 50,160 Q 250,120 450,160 Q 650,200 850,160 Q 1050,120 1180,160" 
+          fill="none" stroke="url(#accentGradient)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="8,4" style="animation-delay: 2s;"/>
+  </g>
+  
+  <!-- Accent bar (animated shimmer) -->
+  <rect x="100" y="175" width="1000" height="3" fill="url(#accentGradient)" opacity="0.4">
+    <animate attributeName="opacity" values="0.2;0.6;0.2" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  
+  <!-- Main title - FOREGROUND -->
+  <text x="600" y="135" text-anchor="middle" class="title-text" 
+        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="48" font-weight="800" fill="url(#titleGradient)" letter-spacing="-0.5px">
+    Awesome-Online-Invoicing
+  </text>
+  
+  <!-- Subtitle - FOREGROUND -->
+  <text x="600" y="185" text-anchor="middle" class="subtitle-text"
+        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="18" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.5px">
+    Curated SaaS &amp; Open-Source Invoicing Ecosystem  •  Self-Hosted  •  Recurring Billing  •  Payment Collection
+  </text>
+  
+  <!-- Version/Date badge - FOREGROUND -->
+  <g transform="translate(600, 225)">
+    <rect x="-100" y="-14" width="200" height="28" rx="14" fill="rgba(30,41,59,0.8)" stroke="rgba(148,163,184,0.2)" stroke-width="1"/>
+    <text x="0" y="4" text-anchor="middle" 
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+          font-size="12" font-weight="500" fill="#94a3b8">
+      Updated: March 2026  •  v2.0
+    </text>
+  </g>
+  
+  <!-- Corner decorative elements - FOREGROUND -->
+  <g opacity="0.6">
+    <!-- Top-left -->
+    <path d="M 40,40 L 40,80 M 40,40 L 80,40" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"/>
+    <!-- Top-right -->
+    <path d="M 1160,40 L 1120,40 M 1160,40 L 1160,80" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+    <!-- Bottom-left -->
+    <path d="M 40,260 L 40,220 M 40,260 L 80,260" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round"/>
+    <!-- Bottom-right -->
+    <path d="M 1160,260 L 1120,260 M 1160,260 L 1160,220" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
