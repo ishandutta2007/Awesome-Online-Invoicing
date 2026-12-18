@@ -7,7 +7,7 @@
 [![Awesome](https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jc4xtF58Ve)
 [![GitHub followers](https://img.shields.io/github/followers/ishandutta2007?label=Follow)](https://github.com/ishandutta2007)
-[![GitHub stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Online-Invoicing?style=social)](https://github.com/ishandutta2007/Awesome-Online-Invoicing/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Online-Invoicing?style=social)](https://github.com/ishandutta2007/Awesome-Online-Invoicing/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Online-Invoicing?style=social)](https://github.com/ishandutta2007/Awesome-Online-Invoicing/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -55,7 +55,7 @@ The global **online invoicing & billing software market** is estimated at **$12�
 
 ## Open-Source GitHub Projects ⭐
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|---------|---------|-------------|
 | **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/erpnext?style=social)](https://github.com/frappe/erpnext/stargazers) | GPL-3.0 | Full-featured ERP with invoicing, accounting, inventory, CRM, HR, projects — 42,244★ |
 | **[Sentry](https://github.com/getsentry/sentry)** | [![GitHub Repo stars](https://img.shields.io/github/stars/getsentry/sentry?style=social)](https://github.com/getsentry/sentry/stargazers) | BSD-3-Clause | Error tracking & performance monitoring; includes billing/invoicing integrations — 46,004★ |
@@ -70,7 +70,7 @@ The global **online invoicing & billing software market** is estimated at **$12�
 | **[Invoiced (mpdroog/invoiced)](https://github.com/mpdroog/invoiced)** | [![GitHub Repo stars](https://img.shields.io/github/stars/mpdroog/invoiced?style=social)](https://github.com/mpdroog/invoiced/stargazers) | BSD-2-Clause | Self-hosted, TOML-file storage, Git audit trail, UBL XML, CAMT053 import — 14★ |
 | **[Fincas](https://github.com/fincas/fincas)** | [![GitHub Repo stars](https://img.shields.io/github/stars/fincas/fincas?style=social)](https://github.com/fincas/fincas/stargazers) | MIT | Django commerce platform with invoicing, double-entry ledger, Stripe — emerging |
 
-> **Table sorted by GitHub stars (descending)** — ERPNext and Sentry lead by massive margins as general-purpose platforms; Akaunting, Invoice Ninja, and Crater are dedicated invoicing solutions; Kill Bill specializes in subscription billing; Manta is a desktop app; InvoicePlane is a classic PHP invoicer; OpenCollective adds invoicing to collective funding; accountill and Fincas are modern full-stack entries; mpdroog/invoiced is minimal but unique with Git-backed TOML storage.
+> **Table sorted by GitHub_Stars (descending)** — ERPNext and Sentry lead by massive margins as general-purpose platforms; Akaunting, Invoice Ninja, and Crater are dedicated invoicing solutions; Kill Bill specializes in subscription billing; Manta is a desktop app; InvoicePlane is a classic PHP invoicer; OpenCollective adds invoicing to collective funding; accountill and Fincas are modern full-stack entries; mpdroog/invoiced is minimal but unique with Git-backed TOML storage.
 
 ---
 
